@@ -1,0 +1,5 @@
+To export the project files:
+1. Save these files into a folder named 'heritage-haveli'.
+2. Add your authentic heritage photographs into public/images as suggested.
+3. Run: npm install && npm run dev to preview locally.
+4. Deploy to Vercel for a live preview link.
